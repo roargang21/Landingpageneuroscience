@@ -1,0 +1,64 @@
+:root{
+  /* backgrounds */
+  --bg-dark:#1e1733;       /* banner, header, quote, footer */
+  --bg-dark-2:#2c2348;     /* raised panels on dark */
+  --bg-light:#dfe3e3;      /* the .content section */
+  --bg-card:#eef1f1;       /* each .cards box */
+
+  /* accents */
+  --accent:#9e2f5a;        /* main = deep magenta */
+  --accent-dark:#6e1f3e;   /* darker magenta for hovers/shadows */
+  --accent-2:#3a8a9e;      /* secondary = cobalt teal */
+
+  /* text */
+  --text-light:#e9ecf3;    /* text on dark backgrounds */
+  --text-dark:#1e1733;     /* text on light backgrounds */
+  --text-muted:#6f8a92;    /* quiet text: nav links, captions */
+
+  /* lines + spacing */
+  --line:rgba(255,255,255,.10);
+  --space-1:8px; --space-2:16px; --space-3:24px;
+  --space-4:40px; --space-5:64px; --space-6:104px;
+  --maxw:1080px;
+}
+
+.banner   { background: var(--bg-dark);  color: var(--text-light); }
+.header   { background: var(--bg-dark);  color: var(--text-light); }
+.content  { background: var(--bg-light); }          /* the light band */
+.cards    { background: var(--bg-card);  color: var(--text-dark); }
+.quote    { background: var(--bg-dark);  color: var(--text-light); }
+.footer   { background: var(--bg-dark);  color: var(--text-muted); }
+
+.banner a       { color: var(--accent); }       /* the Home link */
+.cards h3       { color: var(--text-dark); }
+.cards .tag     { color: var(--accent-2); }      /* teal eyebrow labels */
+.quote span     { color: var(--accent); }        /* highlighted word */
+button          { background: var(--accent); color: #fff; }
+button:hover    { background: var(--accent-dark); }
+
+
+.content{
+    padding-bottom: var(--space-5) ;
+}
+.deck {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    
+}
+
+.cards{
+    padding: var(--space-2);
+}
+
+.quote{
+    padding: var(--space-4);
+    font-style: italic;
+    font-size: var(--space-4);
+    text-align: center;
+}
+
+.header,.footer{
+    padding: var(--space-2);
+    
+}
